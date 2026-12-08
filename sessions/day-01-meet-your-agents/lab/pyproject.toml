@@ -1,0 +1,11 @@
+[project]
+name = "day01-lab"
+version = "0.1.0"
+description = "Engineering AI Agents, Day 1 lab: hello.py, a rule-based bot, and a first LLM call"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=1.50",
+]
+
+[tool.uv]
+package = false

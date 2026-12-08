@@ -1,0 +1,23 @@
+# .gitignore for the Engineering AI Agents course
+# Git skips every file and folder listed here.
+
+# API keys and other secrets. Never commit these!
+.env
+.env.*
+# ...but do commit .env.example, because it has no real keys in it
+!.env.example
+
+# Files Python creates by itself
+__pycache__/
+*.pyc
+
+# The virtual environment that "uv sync" makes
+.venv/
+
+# Caches from testing tools
+.pytest_cache/
+.ruff_cache/
+
+# System files that macOS and Windows add to folders
+.DS_Store
+Thumbs.db
