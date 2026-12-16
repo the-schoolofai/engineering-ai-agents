@@ -3,7 +3,7 @@
 This quiz is compulsory. To pass, you need at least 11 out of 15 (70%) on Part A.
 You can retake it as many times as you like, and we'll count your best score.
 
-You can also take the same quiz interactively at the bottom of [lecture-notes.html](lecture-notes.html#quiz).
+You can also take the same quiz interactively at the bottom of [lecture.html](lecture.html#quiz).
 
 ## Part A: Multiple choice (15 questions)
 
